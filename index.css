@@ -1,0 +1,190 @@
+.c-item {
+   height: 450px;
+}
+
+.c-image {
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(0.5);
+}
+
+#about_us{
+   padding: 0px 200px;
+   text-align: justify;
+   padding-top: 15px;
+}
+
+#about_us p {
+   font-size: 1.25rem;
+}
+
+#our_services{
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   align-items: center;
+   background-color: hsla(0, 0%, 0%, 0.062);
+}
+
+#our_services h3 {
+   background-color: white;
+   width: 100%;
+   padding: 0px 200px;
+   padding-bottom: 10px;
+}
+
+#our_services a {
+   text-decoration: none;
+   color: black;
+   font-size: 1.5rem;
+}
+
+#what_we_do {
+   display: grid;
+   grid-template-columns: 1fr 1fr;
+   width: 100%;
+}
+
+#what_we_do div:nth-child(1) {
+   background: linear-gradient(180deg, hsla(210, 100%, 75%, 0.712), hsla(40, 100%, 75%, 0.5));
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   margin-left: 50px;
+   padding: 50px 0;;
+   border-radius: 5px;
+}
+
+#what_we_do div:nth-child(2) {
+   display: grid;
+   grid-template-columns: 1fr;
+   justify-items: center;
+   align-items: center;
+   margin: 0px 30px;
+}
+
+#our_services img {
+   aspect-ratio: 16/9;
+   width: 500px;
+   margin: 5px;
+   border-radius: 5px;
+}
+
+#our_works h3 {
+   padding: 15px 200px;
+   padding-bottom: 10px;
+}
+
+#our_works img {
+   aspect-ratio: 16/9;
+   width: 100%;
+}
+
+footer {
+   font-size: 1.5rem;
+   background-color: black;
+   color: white;
+   text-align: center;
+   margin-top: 15px;
+   padding-bottom: 20px;
+}
+
+footer h3 {
+   padding: 25px 200px;
+   text-align: left;
+}
+
+@media (max-width: 912px) {
+   #about_us{
+      padding: 0px 80px;
+      padding-top: 15px;
+   }
+
+   #our_services img {
+      width: 350px;
+   }
+
+   #our_services h3 {
+      padding: 0px 80px;
+   }
+
+   #our_services a {
+      font-size: 1.25rem;
+   }
+
+   #what_we_do div:nth-child(1) {
+      margin-left: 20px;
+   }
+
+   #what_we_do div:nth-child(2) {
+      margin: 0px 10px;
+   }
+
+   #our_works h3 {
+      padding: 15px 80px;
+      padding-bottom: 10px;
+   }
+
+   footer h3 {
+      padding: 25px 80px;
+   }
+}
+
+@media (max-width: 512px) {
+   .carousel_height {
+      height: 700px;
+   }
+
+   #about_us {
+      padding: 0px 15px;
+      padding-top: 15px;
+      text-align: left;
+   }
+
+   #about_us h3 {
+      text-align: center;
+   }
+
+   #our_services h3 {
+      padding: 0px 10px;
+      text-align: center;
+      padding-bottom: 15px;
+   }
+
+   #our_services a {
+      /* font-size: 1rem; */
+   }
+
+   #what_we_do {
+      display: block;
+   }
+
+   #what_we_do div:nth-child(1) {
+      margin: 0; 
+   }
+
+   #what_we_do div:nth-child(2) {
+      grid-template-columns: 1fr;
+      margin: 0px 30px;
+   }
+
+   #our_services img {
+      width: 100%;
+   }
+
+   #our_works h3 {
+      padding: 15px 0px;
+      padding-bottom: 10px;
+      text-align: center;
+   }
+
+   footer {
+      text-align: center;
+      font-size: 1rem;
+   }
+
+   footer h3 {
+      text-align: center;
+      padding: 15px;
+   }
+}
